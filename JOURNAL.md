@@ -14,7 +14,9 @@ place but I still have to work on dimensions.
 
 ![](https://fabricate.hackclub-assets.com/42c731fb557554ba2da7a171f23e45bc714a407e5eb9b470d7348bf1af4a6f54/image-png/IMG_0084.png)
 
-And so now I’m taking a well deserved break 
+And so now I’m taking a well deserved break.
+
+**Total time: 1hr 24min**
 
 
 ## Day 2
@@ -55,6 +57,7 @@ For Hologuide this is the sequence we’ll use;
 4. The character appears to float:
    The viewer sees the reflected character apparently suspended above HoloGuide.
 
+**Total time: 1hr 42mi**
 
 ## Day 3
 
@@ -97,3 +100,5 @@ well at least that’s how I call it. It’s also our **Audio input**
 And this of course is our main computing system, 
 the one that connects all the above components together **Raspberry Pi 4 model B**.
 Any way thats it for my wiring diagram I hope it at least makes sense.
+
+**Total time: 1hr 45min**
