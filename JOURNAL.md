@@ -1,3 +1,4 @@
+
 ## Day 1
 
 Today I finally started with design (been feeling kinda lazy). 
@@ -17,7 +18,6 @@ place but I still have to work on dimensions.
 And so now I’m taking a well deserved break.
 
 **Total time: 1hr 24min**
-
 
 ## Day 2
 
@@ -102,3 +102,21 @@ the one that connects all the above components together **Raspberry Pi 4 model B
 Any way thats it for my wiring diagram I hope it at least makes sense.
 
 **Total time: 1hr 45min**
+
+
+## Day 4
+
+So today since I was feeling to lazy to continue designing, I decided to write my README and I really didn’t expect it to be that hard, turns out it IS that hard. Anyway I managed to write it and I also added a few essential files. I havent finished my BOM yet because there are still a few stuffs I need to account for and I might make more changes to my README in the future (hopefully not)
+
+https://github.com/Stella802-git/Hologuide.git
+
+That’s the link to my Repository 
+
+![](https://fabricate.hackclub-assets.com/a0438d5d8710f3e5357ddda21bbab433e9bb1099a52db7ec7b48b1e7c9a37ba8/image-png/IMG_0109.png)
+![](https://fabricate.hackclub-assets.com/d2a78dd61405739d25aa25bf6f99b45edb54b1b0d8da8ded7d75ea8413ef62ce/image-png/IMG_0110.png)
+![](https://fabricate.hackclub-assets.com/dcf9b32bc715842d53ee6245d611e1d810e68303341d7663137b2e0fe75a5c63/image-png/IMG_0111.png)
+
+**Total time: 3hrs 12min**
+
+
+
