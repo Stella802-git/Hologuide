@@ -1,0 +1,99 @@
+## Day 1
+
+Today I finally started with design (been feeling kinda lazy). 
+Anyway I did the overall uh structure using 3 cylinders, 
+then I tried to do the holographic projection design, 
+turns out its not as easy as it sounds, I’m not done yet so I’ll continue later.
+
+![](https://fabricate.hackclub-assets.com/c89d56474942e710eb098bebf26b90c9d3cfa90778b770392c5c2cddceacdd8e/image-png/IMG_0083.png)
+
+Then I decided to design the electronics also not easy,
+I couldn’t exactly design it myself using normal shapes since I don’t exactly remember how the parts look like, 
+so I used AI generated parts, and I tried placing the generated parts into their 
+place but I still have to work on dimensions.
+
+![](https://fabricate.hackclub-assets.com/42c731fb557554ba2da7a171f23e45bc714a407e5eb9b470d7348bf1af4a6f54/image-png/IMG_0084.png)
+
+And so now I’m taking a well deserved break 
+
+
+## Day 2
+
+So Hologuide’s main idea is literally the Holographic Design, 
+and I thought I might have to clarify how I’m going to do that, 
+because I’m definitely not making a real hologram…not yet.
+Anyway here’s the Diagram, it’s an example diagram tho not my actual device.
+
+![](https://fabricate.hackclub-assets.com/41c6e565d2e2d822bb80d583c72c1ed2af27f9abeed2be49cc782ffa04e67c22/image-jpeg/IMG_0088.jpeg)
+
+I’ll explain every part. So first things first, there’s always an image source, 
+the image source might be a phone or (for example in my case) an HDMI LCD or OLED. 
+The image Source is like the holder of the image we’re trying to reflect (if that makes sense). 
+
+![](https://fabricate.hackclub-assets.com/8ada3913a38ba37904f24cd38ffef88d83818ed1054daea4f004a645916312dc/image-jpeg/IMG_0092.jpeg)
+
+Then we’ll need a screen Reflector, it’s a normal screen… in a way but if you position it at 
+a certain angle (for example 45 degrees) it reflects the light from the image source 
+in such a way that the image appears to be above the screen. 
+So technically it’s an optical illusion 
+
+![](https://fabricate.hackclub-assets.com/2d8f882b7fd3646fe9ed2a8a6a6974763d1f6d7bf73548fe752f236e2f305c56/image-jpeg/IMG_0089.jpeg)
+
+So basically we’re just messing with light directions and our eyes 
+
+For Hologuide this is the sequence we’ll use;
+
+1. Raspberry Pi renders the avatar:
+   The Pi creates the character animation, facial expressions and speaking movements.
+
+2. HDMI sends the image to the Waveshare:
+   The screen displays the character on a black background.
+
+3. Acrylic reflects the image:
+   The transparent reflector redirects the display's light towards the viewer.
+
+4. The character appears to float:
+   The viewer sees the reflected character apparently suspended above HoloGuide.
+
+
+## Day 3
+
+First I’m going to start by apologizing for my terrible drawing,I’m not exactly the 
+best technically artist in world and in my defense the pencil was picky. 
+Anyway I decided to finish with all the diagrams and stuff before I continue with the design so 
+today I designed Hologuide’s wiring diagram, 
+it’s to show how the components will like work together and how they’re connected 
+and it’s also going to help me once I start building it so I don’t get confused.
+
+![](https://fabricate.hackclub-assets.com/b2d5b2e07b53390341b93e8bd36ff9683b6f2d2cd218406788f8a5bc33c69abe/image-jpeg/IMG_0099.jpeg)
+
+So that’s the diagram, and again I’ll try to explain every part.
+
+![](https://fabricate.hackclub-assets.com/ab347d9dbe7882463d4d359c1752a3fb553ea0fdbee2cbb074551e1f04f14dcc/image-jpeg/IMG_0100.jpeg)
+
+This one is our image source like a screen, it’s where the projection image will be. 
+The blue cable is the **Video Signal**, and the yellow cable is the **Touch and USB Data**.
+
+![](https://fabricate.hackclub-assets.com/17beae0749386f5c31375f99e73c8ac68bd36471b926f7c42e4436cba75c4ad5/image-jpeg/IMG_0101.jpeg)
+
+Next is the **Berry base Mini Speaker**, it’s like Hologuide’s voice, and our **Audio Output**
+
+![](https://fabricate.hackclub-assets.com/306deb6e7c9cdc05fe5dea40cfa832d18a9263cafdbb5453dc789901805f2991/image-jpeg/IMG_0102.jpeg)
+
+Then we have our power supply, this powers the Raspberry Pi, 
+meaning without it well hologuide won’t even function.
+
+![](https://fabricate.hackclub-assets.com/d1b5268db5e33504f70c2dfc2cef0d659ee0d8971966f273f3cca7a522ad4b43/image-jpeg/IMG_0103.jpeg)
+
+Then there’s the storage card, it stores all of Hologuide’s data and probably past conversations.
+
+![](https://fabricate.hackclub-assets.com/1be2b91fcc77d8046e2898c2f3555f81300fd3f7c8d42c2b43abc83b8cdc4792/image-jpeg/IMG_0104.jpeg)
+
+And last but not least **Berry base mini Microphone** which is like Hologuide’s ear, 
+well at least that’s how I call it. It’s also our **Audio input**
+
+![](https://fabricate.hackclub-assets.com/8620bcc377b0bf36e36d02525358048e2cf5da82c82a7667bf18ad2a73c9182f/image-jpeg/IMG_0105.jpeg)
+
+And this of course is our main computing system, 
+the one that connects all the above components together **Raspberry Pi 4 model B**.
+Any way thats it for my wiring diagram I hope it at least makes sense.
