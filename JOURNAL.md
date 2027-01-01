@@ -119,4 +119,25 @@ That’s the link to my Repository
 **Total time: 3hrs 12min**
 
 
+## Day 5
+
+Today, I started with Hologuide’s Software. Well i already had an AI model i was working on, it was a rule-based intent classifier, so I pasted a copy of its code in my editor. My plan is to change the copy from a rule-based intent classifier to a neutral network that way it’s more efficient. It was a little annoying since im kinda new to that side of python but it’s fun seeing how dumb an AI model can be during training. I also made a 5min lapse video showing how my AI communicates at this point.
+
+https://lapse.hackclub.com/timelapse/dW9E-FdLw4qK
+
+My code also has a /teach command, whenever that command is entered, you can teach the AI a new sentence and its intent. Right now I’m trying to modify the code into a neutral network while keeping as much of the original code as possible.
+
+This is an example of a conversation. In the lapse video there’s a sentence I taught Sparkle (the AI model’s name) and I ran the code again and used the same sentence and sparkly got the right intent. And to end the chat just ave to type quit.
+
+![](https://fabricate.hackclub-assets.com/c1e91ce55ce2f16a2b794a762c18f8ef8ba055ec94a504d32290ebc9db242f7c/image-png/IMG_0112.png)
+
+![](https://fabricate.hackclub-assets.com/2240b317ba8dbc3f237b1cb2254488e164336e4bfd1ce2f4377a37a74d8c699d/image-png/IMG_0113.png)
+
+![](https://fabricate.hackclub-assets.com/f63ee4fe7ac3cd2389ebeb6bbc53c846a7f36dcc110eaca5431b7d41c6f41a81/image-png/IMG_0114.png)
+
+So that’s it for now. I have 17 intents, a vocabulary list, a prediction system, word counts and the first layer of a neutral network.
+
+**Total time: 4hrs 36min**
+
+
 
