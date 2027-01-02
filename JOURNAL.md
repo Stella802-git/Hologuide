@@ -141,3 +141,23 @@ So that’s it for now. I have 17 intents, a vocabulary list, a prediction syste
 
 
 
+## Day 6
+
+Today I continued with Sparkly’s Software, I finished the hidden layer and started working on the output layer. It was actually really interesting I mean I know python is in a way complicated and interesting but today i actually learned a few new things and I also used a python library (Numpy). Anyway I worked more on the hidden layer and since I was using so many new commands and stuff it was really confusing and it still is, but at least I got some knowledge out of it.
+
+This one is actually part First layer and part second layer. Encoding the intents means giving all 17 intents and ID number, since the network literally works with numbers and not words.
+![](https://fabricate.hackclub-assets.com/201c77f3bb8ec9f2b8721c9162f26430f4c9e8b7b4b52d637e8c2273ba33f5b5/image-png/IMG_0117.png)
+
+So preparing the training data is basically just finding out how many unique works we have in all training sentences . Unique words like **terrible, good, help…**. Because in building the hidden layer we’re gonna need it.
+![](https://fabricate.hackclub-assets.com/51822cd0e722129f89b642b035015f8c2c189d63da50d8758bbe2ae54dabb3fe/image-png/IMG_0118.png)
+
+Then there’s the Hidden layer. The Hidden Layer literally does all the background calculations, like it has **weights** that determine the importance of an input, and **biases** that act like extra values for the given inputs. That’s also where stuff like ReLU (Rectified Linear Unit) work. ReLU measures the input values so if the result is negative turn it to zero if not then keep it.
+![](https://fabricate.hackclub-assets.com/ea1a527e2189e1343973a482d114a0059632a5ebb70f763e742c4fd1fcb61150/image-png/IMG_0119.png)
+
+And this is the Output layer. The Output layer also does some calculations but not much, it takes the values from the hidden layer and compares it with the intents’ numbers IDs…… and well I’m still finding out more about how it actually works so……
+![](https://fabricate.hackclub-assets.com/8fec386212cb9b46ae765e9ab402c83eaafbea2ade66207b984174d4a25a2503/image-png/IMG_0121.png)
+
+Anyway that’s it for today. And honestly I really thought it be easier to build since I had tried it a few times but turns out what I did is completely different……and wayyy easier but this one is smarter… i think 
+
+**Total time: 3hrs 30min**
+
