@@ -151,7 +151,7 @@ This one is actually part First layer and part second layer. Encoding the intent
 So preparing the training data is basically just finding out how many unique works we have in all training sentences . Unique words like **terrible, good, help…**. Because in building the hidden layer we’re gonna need it.
 ![](https://fabricate.hackclub-assets.com/51822cd0e722129f89b642b035015f8c2c189d63da50d8758bbe2ae54dabb3fe/image-png/IMG_0118.png)
 
-Then there’s the Hidden layer. The Hidden Layer literally does all the background calculations, like it has **weights** that determine the importance of an input, and **biases** that act like extra values for the given inputs. That’s also where stuff like ReLU (Rectified Linear Unit) work. ReLU measures the input values so if the result is negative turn it to zero if not then keep it.
+Then there’s the Hidden layer. The Hidden Layer literally does all the background calculations, like it has **weights** that control how strongly an input influences a neutron, and **biases** that add an adjustable value to the neutron’s calculation, shifting how easily it activates. That’s also where stuff like ReLU (Rectified Linear Unit) work. ReLU measures the input values so if the result is negative turn it to zero if not then keep it.
 ![](https://fabricate.hackclub-assets.com/ea1a527e2189e1343973a482d114a0059632a5ebb70f763e742c4fd1fcb61150/image-png/IMG_0119.png)
 
 And this is the Output layer. The Output layer also does some calculations but not much, it takes the values from the hidden layer and compares it with the intents’ numbers IDs…… and well I’m still finding out more about how it actually works so……
